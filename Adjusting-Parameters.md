@@ -10,4 +10,5 @@ Change the min/max aspect ratio variables in the constants.py file
 `sorteddata = sorted(zip(areaArray, contours), key=lambda x: x[0], reverse=True)`
 
 For Greatest to Small, Keep reverse=True
+
 For Smallest to Great, Make reverse=False
